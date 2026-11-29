@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Richsonic ServiceHub",
+    "slug": "richsonic-servicehub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.richsonic.servicehub",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Richsonic to attach product damage photos.",
+          "cameraPermission": "Allow Richsonic to photograph damaged products."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Richsonic to use your location for item pickup."
+        }
+      ],
+
+
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+
+      "expo-font",
+      "expo-build-properties"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b2db2cd2-33ee-4fcb-ac1b-1765c58d34fb"
+      }
+    },
+    "owner": "lizaf"
+  }
+}

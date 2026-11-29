@@ -1,0 +1,14 @@
+app/node_modules/
+app/.expo/
+app/dist/
+api/config.php
+api/private_uploads/*
+!api/private_uploads/.htaccess
+*.log
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.apk
+*.aab
